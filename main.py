@@ -281,17 +281,70 @@ dct = {"name":"alice", "age":40, "marks":85.5}
 
 # 13 decorators
 
-def decorate(func1): 
-    def inner():
-        print("this is before function execution")
-        func1()
-        print("this is after function execution")
-    return inner
+# def decorate(func1): 
+#     def inner():
+#         print("this is before function execution")
+#         func1()
+#         print("this is after function execution")
+#     return inner
 
-@decorate
-def show():
-    print("this is show function")
-show()
+# @decorate
+# def show():
+#     print("this is show function")
+# show()
+
+# 14 OOP 
+
+# class Employee: 
+#     x = 10 
+
+# emp1 = Employee() 
+# print(emp1.x) 
+
+# class Employee:
+#     def show(self):
+#         print("this is show method")
+
+# emp1 = Employee()
+# emp1.show()
+
+# class Employee:
+#     def __init__(self,salary,name, age): # constructor
+#         self.salary = salary
+#         self.name = name
+#         self.age = age
+
+#     def show(self, id):
+#         print(f"employee name is {self.name} and salary is {self.salary} and id is {id} and age is {self.age}")
+
+# muneeb = Employee(50000, "muneeb", 30)
+# muneeb.show(1200)
+
+# abbas = Employee(860000, "abbas", 40)
+# abbas.show(1201)
+
+
+class Employee:
+    def show(self):
+        print("this is show method")
+
+class Manager(Employee):
+    def manage(self):
+        print("this is manage method")
+
+class Developer(Manager):
+    def develop(self):
+        print("this is develop method")
+
+emp1 = Manager()
+emp1.show() 
+emp2 = Developer()
+emp2.show() 
+
+
+
+
+
 
 
 
